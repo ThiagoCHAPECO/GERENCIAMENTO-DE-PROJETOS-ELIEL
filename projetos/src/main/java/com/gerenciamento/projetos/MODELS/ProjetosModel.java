@@ -7,7 +7,7 @@ import java.util.Objects;
 
 @Entity
 @Table(name = "tb_projeto")
-public class ProjetosModels {
+public class ProjetosModel {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long Id;
@@ -18,10 +18,10 @@ public class ProjetosModels {
     @Column(name = "Data_Fim")
     private LocalDate dataFim;
 
-    public ProjetosModels() {
+    public ProjetosModel() {
     }
 
-    public ProjetosModels(Long id, String nome, LocalDate dataInicio, LocalDate dataFim) {
+    public ProjetosModel(Long id, String nome, LocalDate dataInicio, LocalDate dataFim) {
         Id = id;
         this.nome = nome;
         this.dataInicio = dataInicio;
@@ -63,7 +63,7 @@ public class ProjetosModels {
     @Override
     public boolean equals(Object o) {
         if (o == null || getClass() != o.getClass()) return false;
-        ProjetosModels that = (ProjetosModels) o;
+        ProjetosModel that = (ProjetosModel) o;
         return Objects.equals(Id, that.Id);
     }
 
